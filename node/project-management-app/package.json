@@ -15,7 +15,7 @@
   "dependencies": {
     "@google-cloud/aiplatform": "^3.4.0",
     "@google-cloud/firestore": "^7.1.0",
-    "@google-cloud/functions-framework": "^3.0.0"
+    "@google-cloud/functions-framework": "^5.0.5"
   },
   "devDependencies": {
     "mocha": "^10.2.0",
